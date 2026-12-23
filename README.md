@@ -1,0 +1,1 @@
+Strips trailing whitespace on clipboard pipe input or buffer save, prints compact JSON stats, and exits cleanly on SIGPIPE.
