@@ -1,0 +1,5 @@
+# heath-lab-realm/nvim-trim-json
+lazy-lock.json
+.DS_Store
+build/
+*.swp
